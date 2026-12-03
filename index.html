@@ -1,0 +1,2600 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="handbook">
+  <title>116年度租金補貼申請基準與金額試算｜總管家租賃住宅服務股份有限公司</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Handbook style) */
+      --background: #ffffff;
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+      --error-surface: #fdf3f2;
+
+      /* Semantic */
+      --positive: #00703c;
+      --positive-container: #e6f2ec;
+      --on-positive-container: #004d29;
+      --warning: #b54708;
+      --warning-container: #fef4e6;
+      --on-warning-container: #7a2e0e;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans TC', 'Public Sans', sans-serif;
+      --font-body: 'Noto Sans TC', 'Public Sans', sans-serif;
+      --font-label: 'Noto Sans TC', 'Public Sans', sans-serif;
+
+      /* Shape */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-error-rule: 5px solid var(--error);
+      --inset-positive-rule: 5px solid var(--positive);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #858686;
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Focus token */
+      --focus: var(--primary);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.375rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5625rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-xl);
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Top Index Bar & Header */
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--primary);
+    }
+    .provider-tag {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      font-weight: 700;
+      font-size: var(--label-size);
+    }
+    .page-header {
+      display: grid;
+      gap: var(--space-md);
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .page-title {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--display-size);
+      line-height: 1.15;
+      color: var(--on-surface);
+    }
+    .page-lede {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--on-surface-variant);
+      font-size: var(--subhead-size);
+      line-height: 1.5;
+    }
+
+    /* Section Jump Nav */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--tertiary);
+      font-weight: 700;
+      font-size: var(--body-size);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      border: 1px solid var(--outline-variant);
+      cursor: pointer;
+    }
+    .nav-link:hover {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      text-decoration-thickness: 3px;
+    }
+    .nav-link:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      text-decoration: none;
+      box-shadow: var(--focus-underline);
+    }
+
+    /* Inset Rule Callout */
+    .inset {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .inset--disclaimer {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .inset--positive {
+      border-left: var(--inset-positive-rule);
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+    .inset--error {
+      border-left: var(--inset-error-rule);
+      background: var(--error-surface);
+      color: var(--on-surface);
+    }
+    .disclaimer-strong {
+      font-weight: 800;
+      color: var(--on-surface);
+    }
+    .meta-caption {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Section Headings & Step Badges */
+    .section-block {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .section-header {
+      border-top: 2px solid var(--on-surface);
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .section-title {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      color: var(--on-surface);
+    }
+    .section-desc {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+    }
+    .step-heading {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin: 0 0 var(--space-sm) 0;
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+
+    /* Presets Bar */
+    .presets-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+    }
+    .presets-label {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+      margin-right: var(--space-xs);
+    }
+
+    /* Buttons (Handbook grounded ledge) */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      font-weight: 700;
+      font-size: 0.9375rem;
+      line-height: 1.2;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+    .button:hover {
+      background: var(--tertiary);
+    }
+    .button:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .button--secondary {
+      background: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      box-shadow: var(--button-ground-secondary);
+    }
+    .button--secondary:hover {
+      background: var(--surface-container-low);
+    }
+    .button--secondary[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--button-ground);
+    }
+    .button--subtle {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      box-shadow: var(--button-ground-secondary);
+    }
+    .button--subtle:hover {
+      background: var(--surface-container-high);
+    }
+    .button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    /* Calculator Two-Column Workspace */
+    .calc-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .calc-inputs {
+      display: grid;
+      gap: var(--space-xl);
+    }
+    .input-group-block {
+      display: grid;
+      gap: var(--space-md);
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .input-group-block:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    /* Form Controls */
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+      display: block;
+    }
+    .field-hint {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .field-error-msg {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--error);
+      margin: 0;
+    }
+    .field--has-error {
+      border-left: var(--inset-error-rule);
+      padding-left: var(--space-md);
+    }
+    .input-control,
+    .select-control {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    .select-control {
+      padding-right: var(--space-xl);
+      cursor: pointer;
+    }
+    .rent-sync-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 160px;
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .range-control {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Radio & Checkbox Lists */
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .choice-card {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 2px solid var(--outline-variant);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .choice-card:hover {
+      background: var(--surface-container-low);
+      border-color: var(--outline);
+    }
+    .choice-card:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .choice-card input[type="radio"],
+    .choice-card input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin: 2px 0 0 0;
+      flex-shrink: 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .choice-text {
+      display: grid;
+      gap: 2px;
+      font-size: 0.9375rem;
+    }
+    .choice-title {
+      font-weight: 700;
+    }
+    .choice-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .choice-card:has(input:checked) .choice-sub {
+      color: var(--on-primary-container);
+    }
+
+    /* Sub-panel inside inputs */
+    .sub-panel {
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .sub-panel[hidden] {
+      display: none;
+    }
+
+    /* Live Output / Result Column */
+    .calc-results {
+      display: grid;
+      gap: var(--space-md);
+      position: sticky;
+      top: var(--space-md);
+    }
+    .verdict-panel {
+      border-top: var(--top-index-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .status-tag {
+      display: inline-block;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      width: fit-content;
+    }
+    .status-tag--pass {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+    .status-tag--fail {
+      background: var(--error);
+      color: var(--on-error);
+    }
+    .status-tag--warn {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+    }
+    .hero-figure-label {
+      margin: 0;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .hero-figure {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: clamp(2.25rem, 1.8rem + 1.5vw, 3rem);
+      line-height: 1.1;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .hero-figure--ineligible {
+      color: var(--error);
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .kpi-cell {
+      display: grid;
+      gap: 2px;
+    }
+    .kpi-label {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .kpi-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Summary Lists (Handbook rule-separated key-value rows) */
+    .summary-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--outline-variant);
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      font-size: 0.9375rem;
+    }
+    .summary-key {
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .summary-val {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .summary-val--pass {
+      color: var(--positive);
+      font-weight: 700;
+    }
+    .summary-val--fail {
+      color: var(--error);
+      font-weight: 700;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .inline-toast {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--positive);
+      margin: 0;
+    }
+
+    /* Reference Tables (Handbook ruled tables) */
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: end;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border-top: 2px solid var(--on-surface);
+    }
+    .handbook-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      text-align: left;
+    }
+    .handbook-table th {
+      font-weight: 700;
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      border-bottom: 2px solid var(--on-surface);
+      color: var(--on-surface);
+      white-space: nowrap;
+    }
+    .handbook-table td {
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    .handbook-table th.num,
+    .handbook-table td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .row-highlight {
+      background: var(--primary-container);
+    }
+    .row-highlight td {
+      color: var(--on-primary-container);
+      font-weight: 700;
+    }
+
+    /* Data Visualization (Handbook flat horizontal bar chart) */
+    .chart-panel {
+      display: grid;
+      gap: var(--space-md);
+      padding: var(--space-md) 0;
+    }
+    .chart-title {
+      margin: 0;
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+    }
+    .bar-chart {
+      display: grid;
+      gap: var(--space-md);
+      border-left: 2px solid var(--on-surface);
+      padding-left: var(--space-md);
+    }
+    .bar-group {
+      display: grid;
+      gap: 4px;
+    }
+    .bar-group-label {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+    .bar-track-row {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .bar-tier-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .bar-rail {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--surface-container-low);
+      height: 22px;
+    }
+    .bar-fill {
+      height: 100%;
+    }
+    .bar-fill--t1 { background: var(--data-1); }
+    .bar-fill--t2 { background: var(--data-3); }
+    .bar-fill--t3 { background: var(--data-2); }
+    .bar-val {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    /* Taichung Spotlight Split Grid */
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+    .tier-panel {
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .tier-panel h3 {
+      margin: 0;
+      font-size: var(--subhead-size);
+      font-weight: 800;
+    }
+    .district-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .district-chip {
+      padding: 2px var(--space-sm);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .district-chip--active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Checklist & Agency Lookup */
+    .doc-checklist {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .doc-progress-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      font-weight: 700;
+    }
+
+    /* Disclosure details */
+    details.handbook-details {
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-sm) 0;
+    }
+    details.handbook-details summary {
+      font-weight: 700;
+      color: var(--tertiary);
+      cursor: pointer;
+      padding: var(--space-xs) 0;
+      list-style-position: inside;
+    }
+    details.handbook-details summary:focus-visible {
+      outline: var(--focus-ring);
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+    }
+    details.handbook-details .details-body {
+      padding-top: var(--space-sm);
+      color: var(--on-surface);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--top-index-rule);
+      padding-top: var(--space-lg);
+      padding-bottom: var(--space-xl);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .footer-brand {
+      margin: 0;
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--primary);
+    }
+    .footer-disclaimer {
+      margin: 0;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    @media (max-width: 900px) {
+      .calc-workspace {
+        grid-template-columns: 1fr;
+      }
+      .calc-results {
+        position: static;
+        order: -1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .field-row,
+      .split-grid,
+      .rent-sync-row {
+        grid-template-columns: 1fr;
+      }
+      .kpi-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Index Rule & Civic Masthead -->
+    <header>
+      <div class="index-header">
+        <span>116年度｜300億元中央擴大租金補貼專案計畫</span>
+        <span class="provider-tag">本網站由總管家租賃住宅服務股份有限公司提供</span>
+      </div>
+      <div class="page-header">
+        <h1 class="page-title">租金補貼申請基準與金額試算</h1>
+        <p class="page-lede">
+          依內政部國土管理署 115 年 10 月 13 日公告「116 年 300 億元中央擴大租金補貼專案計畫」彙整。請選擇租屋縣市與行政區、輸入家庭成員所得及身分條件，即時檢核申請資格並試算每月補貼額度。
+        </p>
+        <div class="inset--disclaimer" role="note" aria-label="重要免責聲明">
+          <span class="disclaimer-strong">※ 重要提示：此為試算，一切依照主管機關核定為主。</span>
+          <span class="meta-caption">受理期間：116 年 1 月 1 日 09:00 至 116 年 12 月 31 日 17:00（計畫戶數 74 萬戶）</span>
+        </div>
+        <nav class="quick-nav" aria-label="頁面導覽">
+          <button type="button" class="nav-link" onclick="jumpToSection('sec-calculator')">1. 資格檢核與金額試算器</button>
+          <button type="button" class="nav-link" onclick="jumpToSection('sec-taichung-and-tiers')">2. 各縣市級距與臺中市對照</button>
+          <button type="button" class="nav-link" onclick="jumpToSection('sec-guide')">3. 申請資格、應備文件與受理窗口</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Section 1: Calculator -->
+    <main id="sec-calculator" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">一、租金補貼資格檢核與互動試算器</h2>
+        <p class="section-desc">選擇常用情境範例快速帶入，或依實際租屋狀況調整欄位，右側（行動裝置為上方）將即時計算級距、最高加碼倍數及資格檢核結果。</p>
+      </div>
+
+      <!-- Quick Scenario Presets -->
+      <div class="presets-bar" role="group" aria-label="常見試算情境預設">
+        <span class="presets-label">快速帶入情境：</span>
+        <button type="button" class="button button--secondary" onclick="applyPreset('taichung_single')">臺中市西屯區｜單身青年</button>
+        <button type="button" class="button button--secondary" onclick="applyPreset('taichung_newborn')">臺中市北屯區｜115年新生兒家庭</button>
+        <button type="button" class="button button--secondary" onclick="applyPreset('taipei_newlywed')">臺北市｜115年新婚雙人</button>
+        <button type="button" class="button button--secondary" onclick="applyPreset('newtaipei_lowinc')">新北市板橋區｜低收入戶雙人</button>
+        <button type="button" class="button button--subtle" onclick="resetCalculator()">重設條件</button>
+      </div>
+
+      <div class="calc-workspace">
+        <!-- Left Column: Inputs -->
+        <div class="calc-inputs">
+          <!-- Step 1: Location & Rent -->
+          <section class="input-group-block" aria-labelledby="step-1-heading">
+            <h3 id="step-1-heading" class="step-heading">
+              <span class="step-badge" aria-hidden="true">1</span>
+              <span>租屋縣市、行政區與每月租金</span>
+            </h3>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="input-county">租賃房屋所在縣市</label>
+                <select id="input-county" class="select-control" onchange="handleCountyChange(this.value)"></select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="input-district">行政區 / 區域級別</label>
+                <select id="input-district" class="select-control" onchange="handleInputChange()"></select>
+              </div>
+            </div>
+
+            <div class="field" id="rent-field-group">
+              <label class="field-label" for="input-rent">契約約定每月租金總額（新臺幣元）</label>
+              <p class="field-hint" id="rent-cap-hint">目前地區每月租金上限：45,000 元（含附表二檢核）</p>
+              <div class="rent-sync-row">
+                <input type="range" id="slider-rent" class="range-control" min="1000" max="65000" step="500" value="12000" oninput="syncRentFromSlider(this.value)" aria-label="每月租金滑桿">
+                <input type="number" id="input-rent" class="input-control" min="0" max="200000" step="100" value="12000" oninput="syncRentFromNumber(this.value)">
+              </div>
+              <p class="field-error-msg" id="rent-error-msg" hidden></p>
+            </div>
+          </section>
+
+          <!-- Step 2: Household & Income -->
+          <section class="input-group-block" aria-labelledby="step-2-heading">
+            <h3 id="step-2-heading" class="step-heading">
+              <span class="step-badge" aria-hidden="true">2</span>
+              <span>家庭成員人數與所得門檻檢核</span>
+            </h3>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="input-age-group">申請人年齡與身分</label>
+                <select id="input-age-group" class="select-control" onchange="handleInputChange()">
+                  <option value="under40">已成年，未滿 40 歲</option>
+                  <option value="40plus">已成年，40 歲（含）以上</option>
+                  <option value="minor_eligible">特定符合資格之未成年人（結束安置無法返家／外籍人士監護）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="input-members">家庭成員總人數（人）</label>
+                <select id="input-members" class="select-control" onchange="handleMembersChange(this.value)">
+                  <option value="1">1 人（僅申請人本人）</option>
+                  <option value="2">2 人</option>
+                  <option value="3">3 人</option>
+                  <option value="4">4 人</option>
+                  <option value="5">5 人</option>
+                  <option value="6">6 人</option>
+                  <option value="7">7 人</option>
+                  <option value="8">8 人以上</option>
+                </select>
+              </div>
+            </div>
+            <p class="field-hint">家庭成員指：申請人、配偶、申請人或其配偶之未成年子女（胎兒）、受申請人或其配偶監護之人。</p>
+
+            <div class="field" id="income-field-group">
+              <label class="field-label" for="input-income-mode">所得輸入方式</label>
+              <select id="input-income-mode" class="select-control" onchange="handleIncomeModeChange(this.value)">
+                <option value="monthly_avg">直接輸入「家庭平均每人每月所得」（元/月）</option>
+                <option value="annual_total">輸入「家庭成員最新年度綜所稅各類所得給付總額合計」（元/年，自動換算）</option>
+              </select>
+            </div>
+
+            <div class="field" id="income-value-group">
+              <label class="field-label" for="input-income-val" id="income-val-label">家庭平均每人每月所得（新臺幣元）</label>
+              <p class="field-hint" id="income-val-hint">依附表一，116 年 6 月 30 日前申請採計 114 年度綜所稅所得；7 月 1 日後採計 115 年度。</p>
+              <input type="number" id="input-income-val" class="input-control" min="0" max="10000000" step="100" value="38000" oninput="handleInputChange()">
+              <p class="field-error-msg" id="income-error-msg" hidden></p>
+            </div>
+
+            <div class="field">
+              <span class="field-label">基本申請資格確認（請依實際情況勾選）</span>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="checkbox" id="chk-no-house" checked onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">家庭成員均無自有房屋</span>
+                    <span class="choice-sub">或符合持有未滿40㎡共有等例外</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" id="chk-no-other-sub" checked onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">未接受其他住宅協助</span>
+                    <span class="choice-sub">或切結放棄原政府租金補貼</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" id="chk-legal-house" checked onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">租賃房屋與契約合規</span>
+                    <span class="choice-sub">住家用稅籍、房東非直系親屬</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- Step 3: Tier & Multiplier Status -->
+          <section class="input-group-block" aria-labelledby="step-3-heading">
+            <h3 id="step-3-heading" class="step-heading">
+              <span class="step-badge" aria-hidden="true">3</span>
+              <span>經濟弱勢、家庭狀況與加碼條件</span>
+            </h3>
+
+            <!-- Economic Disadvantage -->
+            <div class="field">
+              <span class="field-label">經濟弱勢身分（影響第一/二/三級距判定及 1.4 倍加碼）</span>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="radio" name="econ-status" value="none" checked onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">無低收／中低收入戶</span>
+                    <span class="choice-sub">一般身分</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="econ-status" value="low" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">低收入戶</span>
+                    <span class="choice-sub">加碼 1.4 倍；2人以上為第一級</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="econ-status" value="midlow" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">中低收入戶</span>
+                    <span class="choice-sub">加碼 1.4 倍；3人以上為第一級</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Youth / Marriage / Children -->
+            <div class="field">
+              <span class="field-label">單身青年、新婚家庭及育有未成年子女加碼條件（同時符合擇高計算）</span>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="checkbox" id="chk-single-youth" checked onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">單身青年（1.2 倍）</span>
+                    <span class="choice-sub">成年未達 40 歲且無配偶子女</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" id="chk-newlywed" onchange="toggleNewlywedPanel(this.checked)">
+                  <span class="choice-text">
+                    <span class="choice-title">新婚家庭（1.3 或 1.5 倍）</span>
+                    <span class="choice-sub">審查基準日前 2 年內結婚登記</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="sub-panel" id="newlywed-panel" hidden>
+              <label class="field-label" for="input-marriage-era">結婚登記日期區間（附表六加碼倍數）</label>
+              <select id="input-marriage-era" class="select-control" onchange="handleInputChange()">
+                <option value="after115">115 年 1 月 1 日後（含本日）登記結婚 → 1.5 倍</option>
+                <option value="before114">114 年 12 月 31 日前（含本日）登記結婚 → 1.3 倍</option>
+              </select>
+              <p class="field-hint">註：離婚後再與原配偶結婚者，不適用新婚家庭加碼與所得3.5倍放寬。</p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="input-children-old">114/12/31 前育有未成年子女（含胎兒）</label>
+                <select id="input-children-old" class="select-control" onchange="handleChildrenChange()">
+                  <option value="0">0 人</option>
+                  <option value="1">1 人（1.4 倍）</option>
+                  <option value="2">2 人（1.6 倍）</option>
+                  <option value="3">3 人（1.8 倍）</option>
+                  <option value="4">4 人（2.0 倍）</option>
+                  <option value="5">5 人（2.2 倍）</option>
+                  <option value="6">6 人（2.4 倍）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="input-children-new">115/1/1 後有新生兒出生數</label>
+                <select id="input-children-new" class="select-control" onchange="handleChildrenChange()">
+                  <option value="0">0 人</option>
+                  <option value="1">1 人（2.0 倍）</option>
+                  <option value="2">2 人（2.5 倍）</option>
+                  <option value="3">3 人（3.0 倍）</option>
+                  <option value="4">4 人（3.5 倍）</option>
+                  <option value="5">5 人（4.0 倍）</option>
+                </select>
+              </div>
+            </div>
+            <p class="field-hint">註：依附表六，115 年 1 月 1 日以後出生之新生兒適用 2.0 / 2.5 / 3.0 倍起之加碼；非該日後出生之未成年子女適用 1.4 / 1.6 / 1.8 倍起之加碼。育有未成年子女（胎兒）2 人以上亦具社會弱勢身分。</p>
+
+            <!-- Social Disadvantage -->
+            <div class="field">
+              <span class="field-label">社會弱勢身分（符合任一項即加碼 1.2 倍，且非屬第三級）</span>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="checkbox" name="social-status" value="身心障礙者" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">身心障礙者</span>
+                    <span class="choice-sub">須附身心障礙證明影本</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" name="social-status" value="65歲以上老人（限申請人）" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">65 歲以上老人（限申請人）</span>
+                    <span class="choice-sub">依戶籍資料認定</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" name="social-status" value="原住民" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">原住民</span>
+                    <span class="choice-sub">依戶籍資料認定</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" name="social-status" value="特殊境遇家庭／家暴性侵受害者" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">特殊境遇家庭／家暴性侵受害者</span>
+                    <span class="choice-sub">須附主管機關公文或保護令等證明</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="checkbox" name="social-status" value="其他社會弱勢身分" onchange="handleInputChange()">
+                  <span class="choice-text">
+                    <span class="choice-title">其他法定社會弱勢</span>
+                    <span class="choice-sub">災民、遊民、未滿25歲結束安置等</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Column: Live Output & Verdict -->
+        <aside class="calc-results" aria-label="即時試算結果與資格檢核" aria-live="polite">
+          <div class="verdict-panel" id="verdict-panel">
+            <span class="status-tag status-tag--pass" id="res-status-tag">初判符合申請資格</span>
+            <div>
+              <p class="hero-figure-label" id="res-hero-label">預估每月可領取租金補貼</p>
+              <p class="hero-figure" id="res-monthly-amount">NT$ 2,880</p>
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi-cell">
+                <span class="kpi-label">預估全年（12個月）補貼</span>
+                <span class="kpi-val" id="res-annual-amount">NT$ 34,560</span>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-label">補貼後每月自付租金</span>
+                <span class="kpi-val" id="res-net-rent">NT$ 9,120</span>
+              </div>
+            </div>
+
+            <ul class="summary-list">
+              <li class="summary-row">
+                <span class="summary-key">租賃地區與級距</span>
+                <span class="summary-val" id="res-tier-desc">臺中市西屯區（甲類）｜第三級</span>
+              </li>
+              <li class="summary-row">
+                <span class="summary-key">基本補貼金額上限</span>
+                <span class="summary-val" id="res-base-amount">2,400 元</span>
+              </li>
+              <li class="summary-row">
+                <span class="summary-key">適用最高加碼倍數</span>
+                <span class="summary-val" id="res-multiplier-desc">1.2 倍（單身青年）</span>
+              </li>
+              <li class="summary-row">
+                <span class="summary-key">算式上限核計</span>
+                <span class="summary-val" id="res-formula-desc">2,400 × 1.2 = 2,880 元</span>
+              </li>
+              <li class="summary-row">
+                <span class="summary-key">實際月租與上限比對</span>
+                <span class="summary-val" id="res-rent-check">12,000 元 ≤ 45,000 元（符合）</span>
+              </li>
+              <li class="summary-row">
+                <span class="summary-key">每人每月所得檢核</span>
+                <span class="summary-val" id="res-income-check">38,000 元 &lt; 49,293 元（符合）</span>
+              </li>
+            </ul>
+
+            <div id="res-reasoning" class="inset">
+              <p class="meta-caption" id="res-reasoning-text" style="color: var(--on-surface);">
+                <strong>計算說明：</strong>依臺中市西屯區第三級基本額度 2,400 元，乘以單身青年 1.2 倍加碼為 2,880 元；因未超過實際租金 12,000 元，依上限核計。
+              </p>
+            </div>
+
+            <div class="result-actions">
+              <button type="button" class="button" onclick="copyResultSummary()">複製試算結果摘要</button>
+              <button type="button" class="button button--secondary" onclick="downloadResultText()">下載試算明細 (.txt)</button>
+            </div>
+            <p class="inline-toast" id="copy-feedback" hidden></p>
+            <p class="meta-caption"><strong>※ 此為試算，一切依照主管機關核定為主。</strong></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Section 2: County Tiers, Taichung Full List, Income & Rent Caps -->
+    <section id="sec-taichung-and-tiers" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">二、各縣市租金補貼級距、所得門檻與租金上限對照</h2>
+        <p class="section-desc">完整列出全臺各直轄市與縣市之第一級、第二級、第三級補貼金額、附表一所得上限與附表二租金上限，並特別彙整臺中市等分區縣市之完整行政區級距對照。</p>
+      </div>
+
+      <!-- Visual Chart Comparison -->
+      <div class="chart-panel">
+        <h3 class="chart-title">各縣市每月基本補貼金額級距上限比較（單位：新臺幣元／尚未加碼）</h3>
+        <div class="bar-chart" aria-label="各縣市基本補貼金額比較長條圖">
+          <div class="bar-group">
+            <span class="bar-group-label">臺北市</span>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第一級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t1" style="width: 100%;"></div><span class="bar-val">8,000 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第二級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t2" style="width: 62.5%;"></div><span class="bar-val">5,000 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第三級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t3" style="width: 37.5%;"></div><span class="bar-val">3,000 元</span></div>
+            </div>
+          </div>
+
+          <div class="bar-group">
+            <span class="bar-group-label">臺中市（甲類 17 區）、新北市（甲類 18 區）、桃園市、新竹縣市</span>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第一級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t1" style="width: 62.5%;"></div><span class="bar-val">5,000 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第二級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t2" style="width: 50%;"></div><span class="bar-val">4,000 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第三級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t3" style="width: 30%;"></div><span class="bar-val">2,400 元</span></div>
+            </div>
+          </div>
+
+          <div class="bar-group">
+            <span class="bar-group-label">臺南市（甲類 19 區）、高雄市（甲類 30 區）</span>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第一級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t1" style="width: 50%;"></div><span class="bar-val">4,000 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第二級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t2" style="width: 45%;"></div><span class="bar-val">3,600 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第三級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t3" style="width: 27.5%;"></div><span class="bar-val">2,200 元</span></div>
+            </div>
+          </div>
+
+          <div class="bar-group">
+            <span class="bar-group-label">臺中／新北／臺南／高雄（乙類行政區）及 其餘 14 縣市</span>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第一級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t1" style="width: 45%;"></div><span class="bar-val">3,600 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第二級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t2" style="width: 40%;"></div><span class="bar-val">3,200 元</span></div>
+            </div>
+            <div class="bar-track-row">
+              <span class="bar-tier-tag">第三級</span>
+              <div class="bar-rail"><div class="bar-fill bar-fill--t3" style="width: 25%;"></div><span class="bar-val">2,000 元</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Taichung & Multi-tier Districts Spotlight -->
+      <div class="inset">
+        <h3 style="margin: 0 0 var(--space-sm) 0; font-size: var(--subhead-size); font-weight: 800;">
+          重點縣市行政區分區檢索（臺中市 29 區完整對照／切換查看新北、臺南、高雄）
+        </h3>
+        <div class="presets-bar" style="padding: var(--space-sm) 0; border: 0; background: transparent;">
+          <button type="button" class="button button--secondary" id="tab-dist-臺中市" aria-pressed="true" onclick="selectDistrictRefCounty('臺中市')">臺中市（29區）</button>
+          <button type="button" class="button button--secondary" id="tab-dist-新北市" aria-pressed="false" onclick="selectDistrictRefCounty('新北市')">新北市（29區）</button>
+          <button type="button" class="button button--secondary" id="tab-dist-臺南市" aria-pressed="false" onclick="selectDistrictRefCounty('臺南市')">臺南市（37區）</button>
+          <button type="button" class="button button--secondary" id="tab-dist-高雄市" aria-pressed="false" onclick="selectDistrictRefCounty('高雄市')">高雄市（38區）</button>
+        </div>
+        <div class="split-grid" id="district-spotlight-grid"></div>
+      </div>
+
+      <!-- Full County Table Filter -->
+      <div class="filter-toolbar">
+        <div class="field" style="flex: 1 1 240px;">
+          <label class="field-label" for="ref-county-filter">篩選縣市或輸入行政區關鍵字（如：西屯、北屯、板橋）</label>
+          <input type="text" id="ref-county-filter" class="input-control" placeholder="例如：臺中市、西屯區、嘉義..." oninput="renderMasterReferenceTable()">
+        </div>
+        <button type="button" class="button button--subtle" onclick="clearRefFilter()">顯示全臺 22 縣市</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="handbook-table" id="master-ref-table">
+          <thead>
+            <tr>
+              <th>縣市與區域分級</th>
+              <th class="num">第一級上限</th>
+              <th class="num">第二級上限</th>
+              <th class="num">第三級上限</th>
+              <th class="num">一般所得上限<br>(最低生活費3倍)</th>
+              <th class="num">新婚／育兒所得上限<br>(最低生活費3.5倍)</th>
+              <th class="num">每月租金上限</th>
+            </tr>
+          </thead>
+          <tbody id="master-ref-tbody"></tbody>
+        </table>
+      </div>
+      <p class="meta-caption">
+        級距認定說明：<strong>第一級</strong>為家庭成員 2 人以上具低收入戶身分，或 3 人以上具中低收入戶身分；<strong>第三級</strong>為家庭成員 1 人且未滿 40 歲且未具經濟或社會弱勢身分者；<strong>第二級</strong>為非屬第一級及第三級者。
+      </p>
+
+      <!-- Bonus Multiplier Reference Table -->
+      <div class="table-wrap">
+        <table class="handbook-table">
+          <thead>
+            <tr>
+              <th>附表六｜加碼身分別</th>
+              <th>適用條件細節</th>
+              <th class="num">補貼金額上限乘數</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>單身青年</strong></td>
+              <td>成年未達 40 歲單身者</td>
+              <td class="num"><strong>1.2 倍</strong></td>
+            </tr>
+            <tr>
+              <td><strong>新婚家庭（114年底前登記）</strong></td>
+              <td>114 年 12 月 31 日前（含本日）登記結婚，審查基準日前 2 年內</td>
+              <td class="num"><strong>1.3 倍</strong></td>
+            </tr>
+            <tr>
+              <td><strong>新婚家庭（115年起登記）</strong></td>
+              <td>115 年 1 月 1 日後（含本日）登記結婚，審查基準日前 2 年內</td>
+              <td class="num"><strong>1.5 倍</strong></td>
+            </tr>
+            <tr>
+              <td><strong>育有未成年子女（114年底前）</strong></td>
+              <td>114 年 12 月 31 日前（含本日）育有未成年子女（胎兒）</td>
+              <td class="num"><strong>1人 1.4 倍／2人 1.6 倍／3人 1.8 倍</strong><br>（逾3人每名 +0.2 倍）</td>
+            </tr>
+            <tr>
+              <td><strong>新生兒出生（115年起出生）</strong></td>
+              <td>115 年 1 月 1 日後（含本日）有新生兒出生</td>
+              <td class="num"><strong>1人 2.0 倍／2人 2.5 倍／3人 3.0 倍</strong><br>（逾3人每名 +0.5 倍）</td>
+            </tr>
+            <tr>
+              <td><strong>經濟弱勢</strong></td>
+              <td>具低收入戶或中低收入戶身分</td>
+              <td class="num"><strong>1.4 倍</strong></td>
+            </tr>
+            <tr>
+              <td><strong>社會弱勢</strong></td>
+              <td>身心障礙、65歲以上老人(限申請人)、原住民、育兒2人以上、特境家庭等</td>
+              <td class="num"><strong>1.2 倍</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 3: Rules, Document Checklist, Channels & Agencies -->
+    <section id="sec-guide" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">三、申請資格門檻、應備文件清單與申請管道</h2>
+        <p class="section-desc">整理 116 年度受理規則、舊戶自動帶入機制、新戶申請管道，以及全臺 22 縣市受理機關聯絡方式。</p>
+      </div>
+
+      <div class="split-grid">
+        <!-- Rules Summary -->
+        <div class="inset">
+          <h3 style="margin: 0 0 var(--space-sm) 0; font-size: var(--subhead-size); font-weight: 800;">重要申請資格與房屋規定摘要</h3>
+          <ul style="margin: 0; padding-left: 1.25rem; display: grid; gap: var(--space-sm);">
+            <li><strong>戶籍與年齡：</strong>中華民國國民在國內設有戶籍，且已成年（或符合規定之特定未成年人）。</li>
+            <li><strong>無自有房屋：</strong>家庭成員均無自有房屋（個別持有面積未滿 40 平方公尺共有房屋且共有人非家庭成員、或公告拆遷／危險標誌／毀損五成以上經認定者視同無自有房屋）。</li>
+            <li><strong>所得採計基準：</strong>審查基準日在 <strong>116 年 6 月 30 日前</strong>之新戶與舊戶採計 <strong>114 年度</strong>綜所稅所得總額；<strong>116 年 7 月 1 日後</strong>新戶採計 <strong>115 年度</strong>所得總額。</li>
+            <li><strong>租屋與租約限制：</strong>房屋須具房屋稅籍且按住家用課稅或建物登記含住／農舍／套房／公寓／宿舍字樣；出租人及所有權人不得為承租人之家庭成員或直系親屬。</li>
+            <li><strong>同址申請戶數上限：</strong>同一租賃地址申請戶數不得超過「房屋稅籍總面積 ÷ 6.88 平方公尺」所得整數。</li>
+            <li><strong>評點說明：</strong>116 年起納入評點基準表，惟 <strong>116 年案件尚不需進行評點程序</strong>。</li>
+          </ul>
+        </div>
+
+        <!-- Application Channels -->
+        <div class="inset">
+          <h3 style="margin: 0 0 var(--space-sm) 0; font-size: var(--subhead-size); font-weight: 800;">舊戶延續與新戶三大申請管道</h3>
+          <ul style="margin: 0; padding-left: 1.25rem; display: grid; gap: var(--space-sm);">
+            <li><strong>舊戶直接帶入（免重新申請）：</strong>115 年 8 月仍有核撥紀錄，或 115/9/1～115/12/31 申請合格並已檢附 116 年有效租約者，由國土管理署直接帶入。租約消滅 3 個月內須補附新租約。</li>
+            <li><strong>新戶線上申請（主要管道）：</strong>備妥文件至內政部國土管理署網站（nlma.gov.tw）首頁右側「重要政策」→「三百億元中央擴大租金補貼線上申請」存檔後點選送出。</li>
+            <li><strong>新戶郵寄申請：</strong>至內政部不動產資訊平台（pip.moi.gov.tw）下載紙本申請書，掛號郵寄至租屋地直轄市、縣（市）政府（以郵戳為憑）。</li>
+            <li><strong>新戶臨櫃申請：</strong>於政府辦公日上班時間，親洽租屋所在地之直轄市、縣（市）政府受理窗口辦理。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive Document Checklist -->
+      <div class="section-block" style="gap: var(--space-md);">
+        <h3 style="margin: 0; font-size: var(--subhead-size); font-weight: 800;">應備文件自我檢查清單（勾選進度將自動保存）</h3>
+        <div class="doc-progress-bar">
+          <span id="doc-progress-text">已確認項目：0 / 6 項</span>
+          <button type="button" class="button button--subtle" style="min-height: 36px; padding: 4px 12px;" onclick="resetDocChecklist()">清除勾選</button>
+        </div>
+        <div class="doc-checklist" id="doc-checklist-container">
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-form" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">1. 租金補貼申請書（採線上申請者免附）</span>
+              <span class="choice-sub">郵寄或臨櫃申請者，須由申請人親筆簽名或蓋章。</span>
+            </span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-lease" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">2. 定期租賃契約影本或電子契約</span>
+              <span class="choice-sub">須於申請日已起租或申請日起 60 日內起租（不得超過 116 年度），載明出租人姓名、承租人姓名與身分證字號、租屋地址、租金金額及租賃期限。</span>
+            </span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-bank" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">3. 申請人金融機構帳戶證明文件（存摺封面影本）</span>
+              <span class="choice-sub">載有申請人戶名及帳號；若帳戶遭強制執行無法使用者，得填具切結書指定帳戶。</span>
+            </span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-fetus" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">4. 胎兒證明文件（申請人或其配偶孕有胎兒時檢附）</span>
+              <span class="choice-sub">審查基準日前 1 個月內醫療院所或衛生單位出具之證明文件影本（如媽媽手冊含產檢紀錄等）。</span>
+            </span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-weak" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">5. 經濟或社會弱勢身分證明文件影本（依附表三）</span>
+              <span class="choice-sub">如低收/中低收證明、身心障礙證明、特境家庭公文、家暴保護令或社政轉介文件（機關得依系統資料協助認定者免附）。</span>
+            </span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" data-doc-id="doc-guard" onchange="handleDocCheckChange()">
+            <span class="choice-text">
+              <span class="choice-title">6. 受監護人戶籍資料或外籍成員統一證號（有該情況時檢附）</span>
+              <span class="choice-sub">有監護職務須附載有監護記事之戶籍資料；外籍、無國籍、陸港澳家庭成員須附移民署核發之統一證號。</span>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Agency Contact Lookup (附表七) -->
+      <div class="section-block" style="gap: var(--space-md);">
+        <div class="filter-toolbar">
+          <div class="field" style="flex: 1 1 260px;">
+            <label class="field-label" for="agency-county-select">查詢各直轄市、縣（市）政府受理單位（附表七）</label>
+            <select id="agency-county-select" class="select-control" onchange="renderAgencyDetail(this.value)"></select>
+          </div>
+        </div>
+        <div class="inset" id="agency-detail-box" aria-live="polite"></div>
+
+        <details class="handbook-details">
+          <summary>展開檢視全臺 22 縣市受理申請及審查機關完整一覽表（附表七）</summary>
+          <div class="details-body">
+            <div class="table-wrap">
+              <table class="handbook-table">
+                <thead>
+                  <tr>
+                    <th>縣市別</th>
+                    <th>受理單位</th>
+                    <th>地址（含郵遞區號）</th>
+                    <th>聯絡電話／傳真</th>
+                    <th>臨櫃時間</th>
+                  </tr>
+                </thead>
+                <tbody id="all-agencies-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p class="footer-brand">本網站由總管家租賃住宅服務股份有限公司提供</p>
+      <p class="footer-disclaimer">免責聲明：此為試算，一切依照主管機關核定為主。</p>
+      <p class="meta-caption">
+        資料來源：內政部國土管理署 115 年 10 月 13 日國署住字第 1151195952 號公告「116 年 300 億元中央擴大租金補貼專案計畫」及附表一至附表七。
+      </p>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // 1. Official Source Dataset (116年度 300億元中央擴大租金補貼專案計畫)
+    // =========================================================================
+    const COUNTY_DATA = [
+      {
+        county: `臺北市`,
+        incomeLimitNormal: 62232,
+        incomeLimitSpecial: 72604,
+        rentCap: 55000,
+        zones: [
+          {
+            zoneId: `all`,
+            label: `全區適用`,
+            tiers: [8000, 5000, 3000],
+            districts: [`中正區`, `大同區`, `中山區`, `松山區`, `大安區`, `萬華區`, `信義區`, `士林區`, `北投區`, `內湖區`, `南港區`, `文山區`]
+          }
+        ]
+      },
+      {
+        county: `臺中市`,
+        incomeLimitNormal: 49293,
+        incomeLimitSpecial: 57509,
+        rentCap: 45000,
+        zones: [
+          {
+            zoneId: `A`,
+            label: `甲類行政區（17區）`,
+            tiers: [5000, 4000, 2400],
+            districts: [`中區`, `北區`, `北屯區`, `西區`, `西屯區`, `東區`, `南區`, `南屯區`, `大里區`, `大雅區`, `潭子區`, `龍井區`, `豐原區`, `大甲區`, `太平區`, `沙鹿區`, `烏日區`]
+          },
+          {
+            zoneId: `B`,
+            label: `乙類行政區（12區）`,
+            tiers: [3600, 3200, 2000],
+            districts: [`東勢區`, `神岡區`, `大安區`, `大肚區`, `外埔區`, `石岡區`, `后里區`, `和平區`, `梧棲區`, `清水區`, `新社區`, `霧峰區`]
+          }
+        ]
+      },
+      {
+        county: `新北市`,
+        incomeLimitNormal: 53250,
+        incomeLimitSpecial: 62125,
+        rentCap: 45000,
+        zones: [
+          {
+            zoneId: `A`,
+            label: `甲類行政區（18區）`,
+            tiers: [5000, 4000, 2400],
+            districts: [`三重區`, `土城區`, `中和區`, `永和區`, `汐止區`, `板橋區`, `新店區`, `新莊區`, `蘆洲區`, `八里區`, `三峽區`, `五股區`, `林口區`, `泰山區`, `淡水區`, `深坑區`, `樹林區`, `鶯歌區`]
+          },
+          {
+            zoneId: `B`,
+            label: `乙類行政區（11區）`,
+            tiers: [3600, 3200, 2000],
+            districts: [`三芝區`, `平溪區`, `石門區`, `石碇區`, `坪林區`, `金山區`, `烏來區`, `貢寮區`, `瑞芳區`, `萬里區`, `雙溪區`]
+          }
+        ]
+      },
+      {
+        county: `桃園市`,
+        incomeLimitNormal: 51558,
+        incomeLimitSpecial: 60151,
+        rentCap: 45000,
+        zones: [
+          {
+            zoneId: `all`,
+            label: `全區適用`,
+            tiers: [5000, 4000, 2400],
+            districts: [`桃園區`, `中壢區`, `平鎮區`, `八德區`, `楊梅區`, `蘆竹區`, `大溪區`, `龍潭區`, `龜山區`, `大園區`, `觀音區`, `新屋區`, `復興區`]
+          }
+        ]
+      },
+      {
+        county: `新竹市`,
+        incomeLimitNormal: 46545,
+        incomeLimitSpecial: 54303,
+        rentCap: 45000,
+        zones: [
+          {
+            zoneId: `all`,
+            label: `全區適用`,
+            tiers: [5000, 4000, 2400],
+            districts: [`東區`, `北區`, `香山區`]
+          }
+        ]
+      },
+      {
+        county: `新竹縣`,
+        incomeLimitNormal: 46545,
+        incomeLimitSpecial: 54303,
+        rentCap: 45000,
+        zones: [
+          {
+            zoneId: `all`,
+            label: `全縣適用`,
+            tiers: [5000, 4000, 2400],
+            districts: [`竹北市`, `竹東鎮`, `新埔鎮`, `關西鎮`, `湖口鄉`, `新豐鄉`, `芎林鄉`, `橫山鄉`, `北埔鄉`, `寶山鄉`, `峨眉鄉`, `尖石鄉`, `五峰鄉`]
+          }
+        ]
+      },
+      {
+        county: `臺南市`,
+        incomeLimitNormal: 46545,
+        incomeLimitSpecial: 54303,
+        rentCap: 40000,
+        zones: [
+          {
+            zoneId: `A`,
+            label: `甲類行政區（19區）`,
+            tiers: [4000, 3600, 2200],
+            districts: [`中西區`, `北區`, `安平區`, `東區`, `南區`, `永康區`, `善化區`, `新市區`, `安南區`, `仁德區`, `安定區`, `西港區`, `佳里區`, `柳營區`, `麻豆區`, `新化區`, `新營區`, `歸仁區`, `鹽水區`]
+          },
+          {
+            zoneId: `B`,
+            label: `乙類行政區（18區）`,
+            tiers: [3600, 3200, 2000],
+            districts: [`下營區`, `將軍區`, `學甲區`, `關廟區`, `七股區`, `大內區`, `山上區`, `六甲區`, `北門區`, `左鎮區`, `玉井區`, `白河區`, `官田區`, `東山區`, `南化區`, `後壁區`, `楠西區`, `龍崎區`]
+          }
+        ]
+      },
+      {
+        county: `高雄市`,
+        incomeLimitNormal: 50910,
+        incomeLimitSpecial: 59395,
+        rentCap: 40000,
+        zones: [
+          {
+            zoneId: `A`,
+            label: `甲類行政區（30區）`,
+            tiers: [4000, 3600, 2200],
+            districts: [`小港區`, `旗津區`, `大社區`, `大寮區`, `大樹區`, `仁武區`, `岡山區`, `林園區`, `梓官區`, `鳥松區`, `茄萣區`, `湖內區`, `路竹區`, `旗山區`, `鳳山區`, `橋頭區`, `燕巢區`, `三民區`, `左營區`, `前金區`, `前鎮區`, `苓雅區`, `新興區`, `楠梓區`, `鼓山區`, `鹽埕區`, `永安區`, `阿蓮區`, `美濃區`, `彌陀區`]
+          },
+          {
+            zoneId: `B`,
+            label: `乙類行政區（8區）`,
+            tiers: [3600, 3200, 2000],
+            districts: [`內門區`, `六龜區`, `田寮區`, `甲仙區`, `杉林區`, `那瑪夏區`, `茂林區`, `桃源區`]
+          }
+        ]
+      },
+      { county: `基隆市`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全區適用`, tiers: [3600, 3200, 2000], districts: [`全基隆市各區`] }] },
+      { county: `宜蘭縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全宜蘭縣各鄉鎮市`] }] },
+      { county: `苗栗縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全苗栗縣各鄉鎮市`] }] },
+      { county: `彰化縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全彰化縣各鄉鎮市`] }] },
+      { county: `南投縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全南投縣各鄉鎮市`] }] },
+      { county: `雲林縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全雲林縣各鄉鎮市`] }] },
+      { county: `嘉義市`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全區適用`, tiers: [3600, 3200, 2000], districts: [`全嘉義市各區`] }] },
+      { county: `嘉義縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全嘉義縣各鄉鎮市`] }] },
+      { county: `屏東縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全屏東縣各鄉鎮市`] }] },
+      { county: `花蓮縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全花蓮縣各鄉鎮市`] }] },
+      { county: `臺東縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全臺東縣各鄉鎮市`] }] },
+      { county: `澎湖縣`, incomeLimitNormal: 46545, incomeLimitSpecial: 54303, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全澎湖縣各鄉鎮市`] }] },
+      { county: `金門縣`, incomeLimitNormal: 45519, incomeLimitSpecial: 53106, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全金門縣各鄉鎮`] }] },
+      { county: `連江縣`, incomeLimitNormal: 45519, incomeLimitSpecial: 53106, rentCap: 39000, zones: [{ zoneId: `all`, label: `全縣適用`, tiers: [3600, 3200, 2000], districts: [`全連江縣各鄉`] }] }
+    ];
+
+    const AGENCY_DATA = [
+      { county: `臺中市`, org: `臺中市政府住宅發展工程處(住宅服務科)`, address: `407662臺中市西屯區文心路二段588號`, phone: `(04)2293-6001`, fax: `無`, hours: `平日 08:00～12:00、13:00～17:00` },
+      { county: `臺北市`, org: `臺北市政府都市發展局(住宅企劃科)`, address: `100207臺北市中正區羅斯福路一段8號9樓`, phone: `(02)2777-2186轉0再轉1或9`, fax: `(02)2777-1061`, hours: `平日 09:00～17:00（中午不休息）` },
+      { county: `新北市`, org: `新北市政府城鄉發展局(住宅發展科)`, address: `220242新北市板橋區中山路1段161號1樓`, phone: `(02)8979-8800`, fax: `(02)2961-6110`, hours: `平日 09:00～17:00（中午臨櫃不休息）` },
+      { county: `桃園市`, org: `桃園市政府住宅發展及都市更新處(住宅服務科)`, address: `330060桃園市桃園區力行路300號`, phone: `(03)332-4700轉6`, fax: `(03)332-4669`, hours: `平日 08:00～17:00（中午不休息）` },
+      { county: `臺南市`, org: `臺南市政府都市發展局(都市住宅科)`, address: `永華市政中心：70801臺南市安平區永華路2段6號 ／ 新營辦公室：730005臺南市新營區中正路15號`, phone: `(06)299-1111轉1347、7801、7802 ／ 新營：(06)632-3080`, fax: `(06)298-2834 ／ (06)632-3587`, hours: `平日 09:00～11:30、14:00～16:30` },
+      { county: `高雄市`, org: `高雄市政府都市發展局(住宅發展處)`, address: `802015高雄市苓雅區凱旋一路160號1樓`, phone: `(07)331-2103`, fax: `(07)331-2077`, hours: `平日 08:00～12:00、13:30～17:00` },
+      { county: `基隆市`, org: `基隆市政府都市發展處(住宅及都更科)`, address: `202201基隆市中正區信三路36號1樓（新昆明醫院旁）`, phone: `(02)2428-2821、(02)2425-2275、(02)2420-1122轉1831~1832`, fax: `(02)2425-9055`, hours: `平日 09:00～12:00、14:00～17:00` },
+      { county: `宜蘭縣`, org: `宜蘭縣政府地政處(地權科)`, address: `26060宜蘭市縣政北路1號`, phone: `(03)925-1000轉1153、1160、1161、1162、1165`, fax: `(03)925-5080`, hours: `平日 09:00～12:00、14:00～17:00` },
+      { county: `新竹縣`, org: `新竹縣政府產業發展處(都市設計審議科)`, address: `30210新竹縣竹北市光明六路10號(西側一樓)`, phone: `(03)551-8101轉6186、6183、6190~6193`, fax: `(03)558-9621`, hours: `平日 09:00～12:00、13:00～17:00` },
+      { county: `新竹市`, org: `新竹市政府都市發展處(都市更新科)`, address: `新竹市大同路108號1樓`, phone: `(03)526-6240、(03)526-7630`, fax: `(03)526-8337`, hours: `平日 08:30～11:30、13:30～16:30` },
+      { county: `苗栗縣`, org: `苗栗縣政府工商發展處(公用事業科)`, address: `36001苗栗縣苗栗市縣府路100號 ／ 苗北辦公室：35059苗栗縣竹南鎮公園二街15號`, phone: `(037)559-952、(037)558-262、(037)559-918 ／ 苗北：(037)559-311、(037)559-315`, fax: `(037)359-991 ／ (037)559-335`, hours: `平日 08:30～11:30、13:30～16:30` },
+      { county: `彰化縣`, org: `彰化縣政府工務處(建築工程科)`, address: `50001彰化市中山路二段416號2樓`, phone: `(04)753-2194`, fax: `(04)728-9456`, hours: `平日 08:30～12:00、13:00～17:00` },
+      { county: `南投縣`, org: `南投縣政府建設處(城鄉發展科)`, address: `54001南投縣南投市中興路660號`, phone: `(049)222-0711、(049)222-2106轉1431、1432`, fax: `(049)224-3109`, hours: `平日 08:30～12:00、13:30～17:00` },
+      { county: `雲林縣`, org: `雲林縣政府建設處(使用管理及國宅科)`, address: `64001雲林縣斗六市雲林路2段515號 ／ 640101雲林縣斗六市府中街28號`, phone: `(05)552-2183、(05)552-2000轉2183 ／ (05)5360-817、(05)5360-857`, fax: `(05)537-1601 ／ (05)536-2011`, hours: `雲林路：平日 08:30～11:00、14:00～16:00；府中街：平日 08:00～17:30（中午不休息）` },
+      { county: `嘉義縣`, org: `嘉義縣政府經濟發展處(使用管理科)`, address: `61249嘉義縣太保市祥和一路東段1號`, phone: `(05)362-0123轉8174、8176、8606`, fax: `(05)362-3883`, hours: `平日 08:00～12:00、13:00～17:00` },
+      { county: `嘉義市`, org: `嘉義市政府工務處(使用管理科)`, address: `600071嘉義市西區中興路353號10樓（專案辦公室） ／ 600211嘉義市東區中山路199號`, phone: `(05)291-0069 ／ (05)225-4321轉214`, fax: `(05)291-0130 ／ (05)227-9520`, hours: `平日 09:00～12:00、14:00～17:00` },
+      { county: `屏東縣`, org: `屏東縣政府城鄉發展處(城鄉規劃科)`, address: `90001屏東市自由路527號`, phone: `(08)732-0415轉3326、3352、3353`, fax: `(08)734-2403`, hours: `平日 08:30～11:30、14:00～17:00` },
+      { county: `花蓮縣`, org: `花蓮縣政府建設處(都市計畫科)`, address: `97001花蓮市府前路17號`, phone: `(03)824-2688、(03)822-7171轉534、535`, fax: `(03)823-0850`, hours: `平日 09:00～12:00、14:00～17:00` },
+      { county: `臺東縣`, org: `臺東縣政府建設處(都市計畫科)`, address: `95001臺東市中山路276號`, phone: `(089)346-850、(089)353-296、(089)326-141轉334~336`, fax: `(089)349-142`, hours: `平日 08:00～12:00、13:30～17:30` },
+      { county: `澎湖縣`, org: `澎湖縣政府建設處(建築管理科)`, address: `88043馬公市治平路32號`, phone: `(06)927-2203、(06)927-0690、(06)927-4400轉405~410`, fax: `(06)927-7260`, hours: `平日 08:30～12:00、13:30～17:00` },
+      { county: `金門縣`, org: `金門縣政府城鄉發展處(城鄉規劃科)`, address: `89345金門縣金城鎮民生路60號`, phone: `(082)318-823轉62395、62397、62398`, fax: `(082)323-418`, hours: `平日 08:30～12:00、13:30～17:00` },
+      { county: `連江縣`, org: `連江縣政府產業發展處(產業科)`, address: `20942連江縣南竿鄉清水村101號`, phone: `(0836)22-975轉132`, fax: `(0836)26-978`, hours: `平日 08:30～12:00、13:30～17:30` }
+    ];
+
+    // App State
+    let currentDistrictRefCounty = `臺中市`;
+    let docCheckedMap = {};
+    let lastCalculationReportText = ``;
+
+    // =========================================================================
+    // 2. Navigation & Helpers
+    // =========================================================================
+    function jumpToSection(id) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function formatCurrency(num) {
+      return Number(num).toLocaleString(`zh-TW`);
+    }
+
+    function getCountyRecord(countyName) {
+      return COUNTY_DATA.find(function (c) { return c.county === countyName; }) || COUNTY_DATA[1];
+    }
+
+    function getZoneForDistrict(countyRec, districtName) {
+      for (let i = 0; i < countyRec.zones.length; i++) {
+        if (countyRec.zones[i].districts.indexOf(districtName) !== -1) {
+          return countyRec.zones[i];
+        }
+      }
+      return countyRec.zones[0];
+    }
+
+    // =========================================================================
+    // 3. Populate Select Controls
+    // =========================================================================
+    function initCountySelectors() {
+      const countySel = document.getElementById(`input-county`);
+      const agencySel = document.getElementById(`agency-county-select`);
+      if (countySel) {
+        countySel.innerHTML = ``;
+        COUNTY_DATA.forEach(function (c) {
+          const opt = document.createElement(`option`);
+          opt.value = c.county;
+          opt.textContent = c.county;
+          countySel.appendChild(opt);
+        });
+        countySel.value = `臺中市`;
+      }
+      if (agencySel) {
+        agencySel.innerHTML = ``;
+        AGENCY_DATA.forEach(function (a) {
+          const opt = document.createElement(`option`);
+          opt.value = a.county;
+          opt.textContent = a.county + ` — ` + a.org;
+          agencySel.appendChild(opt);
+        });
+        agencySel.value = `臺中市`;
+      }
+    }
+
+    function populateDistrictsForCounty(countyName, preferredDistrict) {
+      const districtSel = document.getElementById(`input-district`);
+      if (!districtSel) return;
+      const countyRec = getCountyRecord(countyName);
+      districtSel.innerHTML = ``;
+
+      countyRec.zones.forEach(function (zone) {
+        const group = document.createElement(`optgroup`);
+        group.label = zone.label + `（${formatCurrency(zone.tiers[0])}／${formatCurrency(zone.tiers[1])}／${formatCurrency(zone.tiers[2])} 元）`;
+        zone.districts.forEach(function (dist) {
+          const opt = document.createElement(`option`);
+          opt.value = dist;
+          opt.textContent = countyRec.zones.length > 1 ? `${dist}（${zone.label.slice(0, 2)}）` : dist;
+          group.appendChild(opt);
+        });
+        districtSel.appendChild(group);
+      });
+
+      if (preferredDistrict) {
+        districtSel.value = preferredDistrict;
+      }
+      if (!districtSel.value) {
+        if (countyName === `臺中市`) {
+          districtSel.value = `西屯區`;
+        } else if (countyRec.zones[0] && countyRec.zones[0].districts[0]) {
+          districtSel.value = countyRec.zones[0].districts[0];
+        }
+      }
+    }
+
+    // =========================================================================
+    // 4. Dual-Input Sync & Form Event Handlers (Hoisted Functions)
+    // =========================================================================
+    function handleCountyChange(countyName) {
+      populateDistrictsForCounty(countyName);
+      const agencySel = document.getElementById(`agency-county-select`);
+      if (agencySel) {
+        agencySel.value = countyName;
+        renderAgencyDetail(countyName);
+      }
+      handleInputChange();
+    }
+
+    function syncRentFromSlider(val) {
+      const numEl = document.getElementById(`input-rent`);
+      if (numEl) numEl.value = val;
+      handleInputChange();
+    }
+
+    function syncRentFromNumber(val) {
+      const sliderEl = document.getElementById(`slider-rent`);
+      const num = parseInt(val, 10);
+      if (sliderEl && !isNaN(num)) {
+        sliderEl.value = Math.min(Math.max(num, 1000), 65000);
+      }
+      handleInputChange();
+    }
+
+    function handleIncomeModeChange(mode) {
+      const label = document.getElementById(`income-val-label`);
+      const valInput = document.getElementById(`input-income-val`);
+      if (label && valInput) {
+        if (mode === `annual_total`) {
+          label.textContent = `家庭成員最新年度綜所稅各類所得給付總額合計（新臺幣元／年）`;
+          const currentMonthly = parseFloat(valInput.value) || 38000;
+          const members = parseInt((document.getElementById(`input-members`) || {}).value, 10) || 1;
+          if (currentMonthly < 150000) {
+            valInput.value = Math.round(currentMonthly * 12 * members);
+          }
+        } else {
+          label.textContent = `家庭平均每人每月所得（新臺幣元／月）`;
+          const currentAnnual = parseFloat(valInput.value) || 456000;
+          const members = parseInt((document.getElementById(`input-members`) || {}).value, 10) || 1;
+          if (currentAnnual >= 150000) {
+            valInput.value = Math.round(currentAnnual / 12 / members);
+          }
+        }
+      }
+      handleInputChange();
+    }
+
+    function handleMembersChange(val) {
+      const members = parseInt(val, 10) || 1;
+      const singleChk = document.getElementById(`chk-single-youth`);
+      if (members > 1 && singleChk && singleChk.checked) {
+        singleChk.checked = false;
+      }
+      handleInputChange();
+    }
+
+    function toggleNewlywedPanel(checked) {
+      const panel = document.getElementById(`newlywed-panel`);
+      if (panel) panel.hidden = !checked;
+      if (checked) {
+        const singleChk = document.getElementById(`chk-single-youth`);
+        const membersEl = document.getElementById(`input-members`);
+        if (singleChk) singleChk.checked = false;
+        if (membersEl && parseInt(membersEl.value, 10) < 2) {
+          membersEl.value = `2`;
+        }
+      }
+      handleInputChange();
+    }
+
+    function handleChildrenChange() {
+      const oldC = parseInt((document.getElementById(`input-children-old`) || {}).value, 10) || 0;
+      const newC = parseInt((document.getElementById(`input-children-new`) || {}).value, 10) || 0;
+      const totalC = oldC + newC;
+      if (totalC > 0) {
+        const singleChk = document.getElementById(`chk-single-youth`);
+        const membersEl = document.getElementById(`input-members`);
+        if (singleChk) singleChk.checked = false;
+        if (membersEl && parseInt(membersEl.value, 10) < 1 + totalC) {
+          membersEl.value = String(Math.min(8, 1 + totalC));
+        }
+      }
+      handleInputChange();
+    }
+
+    function handleInputChange() {
+      calculateAndRender();
+      persistAppState();
+    }
+
+    // =========================================================================
+    // 5. Core Subsidy Calculation Engine
+    // =========================================================================
+    function getRadioValue(name) {
+      const checked = document.querySelector(`input[name="` + name + `"]:checked`);
+      return checked ? checked.value : `none`;
+    }
+
+    function getCheckedSocialList() {
+      const nodes = document.querySelectorAll(`input[name="social-status"]:checked`);
+      const list = [];
+      nodes.forEach(function (n) { list.push(n.value); });
+      return list;
+    }
+
+    function calculateAndRender() {
+      const countyName = (document.getElementById(`input-county`) || {}).value || `臺中市`;
+      const districtName = (document.getElementById(`input-district`) || {}).value || `西屯區`;
+      const rentRaw = parseFloat((document.getElementById(`input-rent`) || {}).value);
+      const rent = isNaN(rentRaw) ? 0 : Math.max(0, rentRaw);
+
+      const ageGroup = (document.getElementById(`input-age-group`) || {}).value || `under40`;
+      const members = parseInt((document.getElementById(`input-members`) || {}).value, 10) || 1;
+      const incomeMode = (document.getElementById(`input-income-mode`) || {}).value || `monthly_avg`;
+      const incomeValRaw = parseFloat((document.getElementById(`input-income-val`) || {}).value);
+      const incomeVal = isNaN(incomeValRaw) ? 0 : Math.max(0, incomeValRaw);
+
+      const noHouse = !!(document.getElementById(`chk-no-house`) || {}).checked;
+      const noOtherSub = !!(document.getElementById(`chk-no-other-sub`) || {}).checked;
+      const legalHouse = !!(document.getElementById(`chk-legal-house`) || {}).checked;
+
+      const econStatus = getRadioValue(`econ-status`);
+      const isSingleYouth = !!(document.getElementById(`chk-single-youth`) || {}).checked;
+      const isNewlywed = !!(document.getElementById(`chk-newlywed`) || {}).checked;
+      const marriageEra = (document.getElementById(`input-marriage-era`) || {}).value || `after115`;
+      const oldChildren = parseInt((document.getElementById(`input-children-old`) || {}).value, 10) || 0;
+      const newChildren = parseInt((document.getElementById(`input-children-new`) || {}).value, 10) || 0;
+      const totalChildren = oldChildren + newChildren;
+      const checkedSocial = getCheckedSocialList().slice();
+
+      // Auto-include "育有未成年子女（胎兒）2人以上" social disadvantage per 附表三
+      if (totalChildren >= 2 && checkedSocial.indexOf(`育有未成年子女（胎兒）2人以上`) === -1) {
+        checkedSocial.push(`育有未成年子女（胎兒）2人以上`);
+      }
+
+      const countyRec = getCountyRecord(countyName);
+      const zone = getZoneForDistrict(countyRec, districtName);
+
+      // Compute monthly average income per person
+      const monthlyAvgIncome = incomeMode === `annual_total`
+        ? Math.round(incomeVal / 12 / members)
+        : Math.round(incomeVal);
+
+      // Income threshold: 3.5x for newlywed or having minor children (fetus); 3x otherwise
+      const hasFamilyRelaxation = isNewlywed || totalChildren > 0;
+      const incomeLimit = hasFamilyRelaxation ? countyRec.incomeLimitSpecial : countyRec.incomeLimitNormal;
+
+      // Determine Tier (附表五)
+      // Tier 1: (low income && members >= 2) || (midlow income && members >= 3)
+      // Tier 3: members === 1 && age < 40 (under40 or minor_eligible) && econStatus === 'none' && checkedSocial.length === 0 && !isNewlywed && totalChildren === 0
+      // Tier 2: everything else
+      let tierIdx = 1; // 0 = 第一級, 1 = 第二級, 2 = 第三級
+      let tierName = `第二級`;
+      let tierReason = `非屬第一級及第三級條件`;
+
+      if ((econStatus === `low` && members >= 2) || (econStatus === `midlow` && members >= 3)) {
+        tierIdx = 0;
+        tierName = `第一級`;
+        tierReason = econStatus === `low`
+          ? `家庭成員 ${members} 人且具低收入戶身分`
+          : `家庭成員 ${members} 人且具中低收入戶身分`;
+      } else if (
+        members === 1 &&
+        (ageGroup === `under40` || ageGroup === `minor_eligible`) &&
+        econStatus === `none` &&
+        checkedSocial.length === 0 &&
+        !isNewlywed &&
+        totalChildren === 0
+      ) {
+        tierIdx = 2;
+        tierName = `第三級`;
+        tierReason = `家庭成員 1 人、未滿 40 歲且未具經濟或社會弱勢身分`;
+      } else {
+        tierIdx = 1;
+        tierName = `第二級`;
+        if (econStatus !== `none`) {
+          tierReason = `具經濟弱勢身分但家庭人數未達第一級標準（低收須2人、中低收須3人）`;
+        } else if (members === 1 && ageGroup === `40plus`) {
+          tierReason = `家庭成員 1 人且年滿 40 歲`;
+        } else if (members === 1 && checkedSocial.length > 0) {
+          tierReason = `家庭成員 1 人但具社會弱勢身分`;
+        } else {
+          tierReason = `家庭成員 ${members} 人且非屬第一級及第三級條件`;
+        }
+      }
+
+      const baseAmount = zone.tiers[tierIdx];
+
+      // Determine Multipliers (附表六) - take highest
+      const multiplierCandidates = [];
+      if (isSingleYouth && members === 1 && (ageGroup === `under40` || ageGroup === `minor_eligible`) && !isNewlywed && totalChildren === 0) {
+        multiplierCandidates.push({ label: `單身青年`, mult: 1.2 });
+      }
+      if (isNewlywed) {
+        multiplierCandidates.push({
+          label: marriageEra === `after115` ? `115/1/1後登記結婚之新婚家庭` : `114/12/31前登記結婚之新婚家庭`,
+          mult: marriageEra === `after115` ? 1.5 : 1.3
+        });
+      }
+      if (oldChildren > 0) {
+        const oldMult = Number((1.2 + 0.2 * oldChildren).toFixed(1));
+        multiplierCandidates.push({ label: `114/12/31前育有未成年子女 ${oldChildren} 人`, mult: oldMult });
+      }
+      if (newChildren > 0) {
+        const newMult = Number((1.5 + 0.5 * newChildren).toFixed(1));
+        multiplierCandidates.push({ label: `115/1/1後新生兒出生 ${newChildren} 人`, mult: newMult });
+      }
+      if (econStatus === `low` || econStatus === `midlow`) {
+        multiplierCandidates.push({ label: econStatus === `low` ? `經濟弱勢（低收入戶）` : `經濟弱勢（中低收入戶）`, mult: 1.4 });
+      }
+      if (checkedSocial.length > 0) {
+        multiplierCandidates.push({ label: `社會弱勢（${checkedSocial[0]}等）`, mult: 1.2 });
+      }
+
+      let bestMult = 1.0;
+      let bestMultLabel = `無加碼（基本額度 1.0 倍）`;
+      if (multiplierCandidates.length > 0) {
+        multiplierCandidates.sort(function (a, b) { return b.mult - a.mult; });
+        bestMult = multiplierCandidates[0].mult;
+        bestMultLabel = `${bestMult} 倍（${multiplierCandidates[0].label}）`;
+      }
+
+      const rawCap = Math.round(baseAmount * bestMult);
+      const estimatedMonthly = rent > 0 ? Math.min(rawCap, rent) : 0;
+
+      // Eligibility checks
+      const rentUnderCap = rent > 0 && rent <= countyRec.rentCap;
+      const incomeUnderCap = monthlyAvgIncome < incomeLimit;
+      const allBasicsOk = noHouse && noOtherSub && legalHouse;
+      const isEligible = rentUnderCap && incomeUnderCap && allBasicsOk;
+
+      const failReasons = [];
+      if (rent <= 0) failReasons.push(`請輸入實際每月租金金額`);
+      else if (rent > countyRec.rentCap) failReasons.push(`每月租金 ${formatCurrency(rent)} 元超過${countyName}上限 ${formatCurrency(countyRec.rentCap)} 元`);
+      if (!incomeUnderCap) failReasons.push(`每人每月所得 ${formatCurrency(monthlyAvgIncome)} 元未低於${countyName}門檻 ${formatCurrency(incomeLimit)} 元`);
+      if (!noHouse) failReasons.push(`未勾選家庭成員均無自有房屋`);
+      if (!noOtherSub) failReasons.push(`未勾選未接受政府其他住宅協助`);
+      if (!legalHouse) failReasons.push(`未勾選租賃房屋與契約符合規定`);
+
+      // Update Rent & Income inline field validation cues
+      const rentCapHint = document.getElementById(`rent-cap-hint`);
+      if (rentCapHint) {
+        rentCapHint.textContent = `${countyName}每月租金上限：${formatCurrency(countyRec.rentCap)} 元（附表二）`;
+      }
+
+      const rentGroup = document.getElementById(`rent-field-group`);
+      const rentErr = document.getElementById(`rent-error-msg`);
+      if (rentGroup && rentErr) {
+        if (rent <= 0 || rent > countyRec.rentCap) {
+          rentGroup.classList.add(`field--has-error`);
+          rentErr.hidden = false;
+          rentErr.textContent = rent <= 0
+            ? `請輸入大於 0 的每月租金金額，以核計實際補貼上限。`
+            : `目前租金 ${formatCurrency(rent)} 元已超過${countyName}每月上限 ${formatCurrency(countyRec.rentCap)} 元，依規定不符申請房屋要件。`;
+        } else {
+          rentGroup.classList.remove(`field--has-error`);
+          rentErr.hidden = true;
+        }
+      }
+
+      const incGroup = document.getElementById(`income-value-group`);
+      const incErr = document.getElementById(`income-error-msg`);
+      if (incGroup && incErr) {
+        if (!incomeUnderCap) {
+          incGroup.classList.add(`field--has-error`);
+          incErr.hidden = false;
+          incErr.textContent = `換算每人每月所得為 ${formatCurrency(monthlyAvgIncome)} 元，已達或超過${countyName}基準 ${formatCurrency(incomeLimit)} 元（須「低於」該金額）。`;
+        } else {
+          incGroup.classList.remove(`field--has-error`);
+          incErr.hidden = true;
+        }
+      }
+
+      // Update Result Panel
+      const statusTag = document.getElementById(`res-status-tag`);
+      const heroLabel = document.getElementById(`res-hero-label`);
+      const monthlyEl = document.getElementById(`res-monthly-amount`);
+      const annualEl = document.getElementById(`res-annual-amount`);
+      const netRentEl = document.getElementById(`res-net-rent`);
+      const reasoningBox = document.getElementById(`res-reasoning`);
+      const reasoningText = document.getElementById(`res-reasoning-text`);
+
+      if (statusTag && monthlyEl && annualEl && netRentEl && heroLabel) {
+        if (isEligible) {
+          statusTag.className = `status-tag status-tag--pass`;
+          statusTag.textContent = `初判符合申請資格`;
+          heroLabel.textContent = `預估每月可領取租金補貼`;
+          monthlyEl.className = `hero-figure`;
+          monthlyEl.textContent = `NT$ ${formatCurrency(estimatedMonthly)}`;
+          annualEl.textContent = `NT$ ${formatCurrency(estimatedMonthly * 12)}`;
+          netRentEl.textContent = `NT$ ${formatCurrency(Math.max(0, rent - estimatedMonthly))}`;
+        } else {
+          statusTag.className = `status-tag status-tag--fail`;
+          statusTag.textContent = `初判未符合部分申請要件`;
+          heroLabel.textContent = `若條件不符將無法核定（參考級距上限：NT$ ${formatCurrency(rawCap)}）`;
+          monthlyEl.className = `hero-figure hero-figure--ineligible`;
+          monthlyEl.textContent = `NT$ 0（未符資格）`;
+          annualEl.textContent = `NT$ 0`;
+          netRentEl.textContent = `NT$ ${formatCurrency(rent)}`;
+        }
+      }
+
+      const tierDescEl = document.getElementById(`res-tier-desc`);
+      const baseEl = document.getElementById(`res-base-amount`);
+      const multEl = document.getElementById(`res-multiplier-desc`);
+      const formulaEl = document.getElementById(`res-formula-desc`);
+      const rentCheckEl = document.getElementById(`res-rent-check`);
+      const incCheckEl = document.getElementById(`res-income-check`);
+
+      if (tierDescEl) tierDescEl.textContent = `${countyName}${districtName}（${zone.label.replace(/（.*）/, ``)}）｜${tierName}`;
+      if (baseEl) baseEl.textContent = `${formatCurrency(baseAmount)} 元`;
+      if (multEl) multEl.textContent = bestMultLabel;
+      if (formulaEl) {
+        formulaEl.textContent = rent > 0 && rent < rawCap
+          ? `${formatCurrency(baseAmount)} × ${bestMult} = ${formatCurrency(rawCap)}（受實際租金 ${formatCurrency(rent)} 限制）`
+          : `${formatCurrency(baseAmount)} × ${bestMult} = ${formatCurrency(rawCap)} 元`;
+      }
+      if (rentCheckEl) {
+        rentCheckEl.className = `summary-val ${rentUnderCap ? `summary-val--pass` : `summary-val--fail`}`;
+        rentCheckEl.textContent = rent <= 0
+          ? `未輸入有效租金`
+          : `${formatCurrency(rent)} 元 ${rentUnderCap ? `≤` : `>`} ${formatCurrency(countyRec.rentCap)} 元（${rentUnderCap ? `符合` : `超限`}）`;
+      }
+      if (incCheckEl) {
+        incCheckEl.className = `summary-val ${incomeUnderCap ? `summary-val--pass` : `summary-val--fail`}`;
+        const ruleTag = hasFamilyRelaxation ? `3.5倍` : `3倍`;
+        incCheckEl.textContent = `${formatCurrency(monthlyAvgIncome)} 元 ${incomeUnderCap ? `<` : `≥`} ${formatCurrency(incomeLimit)} 元（${ruleTag}・${incomeUnderCap ? `符合` : `超標`}）`;
+      }
+
+      if (reasoningBox && reasoningText) {
+        if (isEligible) {
+          reasoningBox.className = `inset inset--positive`;
+          const extraNote = multiplierCandidates.length > 1
+            ? `（您同時符合 ${multiplierCandidates.length} 項加碼條件，依附表六規定擇高適用 ${bestMult} 倍）`
+            : ``;
+          reasoningText.innerHTML = `<strong>判定說明：</strong>判定為 <strong>${tierName}</strong>（${tierReason}），基本額度 ${formatCurrency(baseAmount)} 元，乘以 ${bestMult} 倍後為 ${formatCurrency(rawCap)} 元${extraNote}；實際租金 ${formatCurrency(rent)} 元，核計每月預估補貼 <strong>${formatCurrency(estimatedMonthly)} 元</strong>。`;
+        } else {
+          reasoningBox.className = `inset inset--error`;
+          reasoningText.innerHTML = `<strong>未符原因：</strong>${failReasons.join(`；`)}。若改善或符合上述條件後，依 ${countyName}${districtName} ${tierName}（${formatCurrency(baseAmount)} 元）及 ${bestMult} 倍加碼試算，補貼上限為 ${formatCurrency(rawCap)} 元。`;
+        }
+      }
+
+      // Build text summary for copy/download
+      lastCalculationReportText = [
+        `【116年度 300億元中央擴大租金補貼｜試算結果摘要】`,
+        `租屋地區：${countyName} ${districtName}（${zone.label}）`,
+        `實際每月租金：NT$ ${formatCurrency(rent)}（地區上限：NT$ ${formatCurrency(countyRec.rentCap)}）`,
+        `家庭人數／平均每人每月所得：${members} 人 ／ NT$ ${formatCurrency(monthlyAvgIncome)}（門檻：< NT$ ${formatCurrency(incomeLimit)}）`,
+        `判定級距：${tierName}（${tierReason}）`,
+        `基本補貼額度：NT$ ${formatCurrency(baseAmount)}`,
+        `適用最高加碼倍數：${bestMultLabel}`,
+        `預估每月補貼金額：${isEligible ? `NT$ ` + formatCurrency(estimatedMonthly) : `未符資格（NT$ 0）`}`,
+        `預估全年（12個月）補貼：${isEligible ? `NT$ ` + formatCurrency(estimatedMonthly * 12) : `NT$ 0`}`,
+        `----------------------------------------`,
+        `※ 免責聲明：此為試算，一切依照主管機關核定為主。`,
+        `本網站由總管家租賃住宅服務股份有限公司提供`
+      ].join(`\n`);
+
+      // Refresh spotlight chip highlight if matching county
+      renderDistrictSpotlight(currentDistrictRefCounty);
+    }
+
+    // =========================================================================
+    // 6. Presets & Copy / Download / Reset
+    // =========================================================================
+    function applyPreset(key) {
+      const countySel = document.getElementById(`input-county`);
+      const rentEl = document.getElementById(`input-rent`);
+      const sliderEl = document.getElementById(`slider-rent`);
+      const ageEl = document.getElementById(`input-age-group`);
+      const membersEl = document.getElementById(`input-members`);
+      const incModeEl = document.getElementById(`input-income-mode`);
+      const incValEl = document.getElementById(`input-income-val`);
+      const singleChk = document.getElementById(`chk-single-youth`);
+      const newlywedChk = document.getElementById(`chk-newlywed`);
+      const marriageEraEl = document.getElementById(`input-marriage-era`);
+      const oldChildEl = document.getElementById(`input-children-old`);
+      const newChildEl = document.getElementById(`input-children-new`);
+
+      // Reset checkboxes/radios first
+      document.querySelectorAll(`input[name="social-status"]`).forEach(function (el) { el.checked = false; });
+      const econNone = document.querySelector(`input[name="econ-status"][value="none"]`);
+      if (econNone) econNone.checked = true;
+      if (document.getElementById(`chk-no-house`)) document.getElementById(`chk-no-house`).checked = true;
+      if (document.getElementById(`chk-no-other-sub`)) document.getElementById(`chk-no-other-sub`).checked = true;
+      if (document.getElementById(`chk-legal-house`)) document.getElementById(`chk-legal-house`).checked = true;
+      if (incModeEl) incModeEl.value = `monthly_avg`;
+      const incLabel = document.getElementById(`income-val-label`);
+      if (incLabel) incLabel.textContent = `家庭平均每人每月所得（新臺幣元／月）`;
+
+      if (key === `taichung_single`) {
+        if (countySel) countySel.value = `臺中市`;
+        populateDistrictsForCounty(`臺中市`, `西屯區`);
+        if (rentEl) rentEl.value = `12000`;
+        if (sliderEl) sliderEl.value = `12000`;
+        if (ageEl) ageEl.value = `under40`;
+        if (membersEl) membersEl.value = `1`;
+        if (incValEl) incValEl.value = `38000`;
+        if (singleChk) singleChk.checked = true;
+        if (newlywedChk) newlywedChk.checked = false;
+        if (oldChildEl) oldChildEl.value = `0`;
+        if (newChildEl) newChildEl.value = `0`;
+      } else if (key === `taichung_newborn`) {
+        if (countySel) countySel.value = `臺中市`;
+        populateDistrictsForCounty(`臺中市`, `北屯區`);
+        if (rentEl) rentEl.value = `22000`;
+        if (sliderEl) sliderEl.value = `22000`;
+        if (ageEl) ageEl.value = `under40`;
+        if (membersEl) membersEl.value = `3`;
+        if (incValEl) incValEl.value = `42000`;
+        if (singleChk) singleChk.checked = false;
+        if (newlywedChk) newlywedChk.checked = false;
+        if (oldChildEl) oldChildEl.value = `0`;
+        if (newChildEl) newChildEl.value = `1`;
+      } else if (key === `taipei_newlywed`) {
+        if (countySel) countySel.value = `臺北市`;
+        populateDistrictsForCounty(`臺北市`, `大安區`);
+        if (rentEl) rentEl.value = `26000`;
+        if (sliderEl) sliderEl.value = `26000`;
+        if (ageEl) ageEl.value = `under40`;
+        if (membersEl) membersEl.value = `2`;
+        if (incValEl) incValEl.value = `58000`;
+        if (singleChk) singleChk.checked = false;
+        if (newlywedChk) newlywedChk.checked = true;
+        if (marriageEraEl) marriageEraEl.value = `after115`;
+        if (oldChildEl) oldChildEl.value = `0`;
+        if (newChildEl) newChildEl.value = `0`;
+      } else if (key === `newtaipei_lowinc`) {
+        if (countySel) countySel.value = `新北市`;
+        populateDistrictsForCounty(`新北市`, `板橋區`);
+        if (rentEl) rentEl.value = `15000`;
+        if (sliderEl) sliderEl.value = `15000`;
+        if (ageEl) ageEl.value = `40plus`;
+        if (membersEl) membersEl.value = `2`;
+        if (incValEl) incValEl.value = `18000`;
+        if (singleChk) singleChk.checked = false;
+        if (newlywedChk) newlywedChk.checked = false;
+        if (oldChildEl) oldChildEl.value = `0`;
+        if (newChildEl) newChildEl.value = `0`;
+        const econLow = document.querySelector(`input[name="econ-status"][value="low"]`);
+        if (econLow) econLow.checked = true;
+      }
+
+      const newlywedPanel = document.getElementById(`newlywed-panel`);
+      if (newlywedPanel && newlywedChk) newlywedPanel.hidden = !newlywedChk.checked;
+
+      const agencySel = document.getElementById(`agency-county-select`);
+      if (agencySel && countySel) {
+        agencySel.value = countySel.value;
+        renderAgencyDetail(countySel.value);
+      }
+
+      handleInputChange();
+    }
+
+    function resetCalculator() {
+      applyPreset(`taichung_single`);
+    }
+
+    function copyResultSummary() {
+      const fb = document.getElementById(`copy-feedback`);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastCalculationReportText).then(function () {
+          if (fb) {
+            fb.hidden = false;
+            fb.textContent = `已將試算結果摘要複製到剪貼簿。`;
+          }
+        }).catch(function () {
+          if (fb) {
+            fb.hidden = false;
+            fb.textContent = `您的瀏覽器環境未開放剪貼簿寫入，請點擊「下載試算明細 (.txt)」。`;
+          }
+        });
+      } else if (fb) {
+        fb.hidden = false;
+        fb.textContent = `請使用「下載試算明細 (.txt)」保存完整結果。`;
+      }
+    }
+
+    function downloadResultText() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: lastCalculationReportText,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `116年度租金補貼試算結果.txt`
+        });
+      } else {
+        const blob = new Blob([lastCalculationReportText], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = `116年度租金補貼試算結果.txt`;
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+    }
+
+    // =========================================================================
+    // 7. Reference Tables & Taichung Spotlight
+    // =========================================================================
+    function selectDistrictRefCounty(countyName) {
+      currentDistrictRefCounty = countyName;
+      [`臺中市`, `新北市`, `臺南市`, `高雄市`].forEach(function (name) {
+        const btn = document.getElementById(`tab-dist-` + name);
+        if (btn) btn.setAttribute(`aria-pressed`, name === countyName ? `true` : `false`);
+      });
+      renderDistrictSpotlight(countyName);
+    }
+
+    function renderDistrictSpotlight(countyName) {
+      const grid = document.getElementById(`district-spotlight-grid`);
+      if (!grid) return;
+      const countyRec = getCountyRecord(countyName);
+      const selectedCounty = (document.getElementById(`input-county`) || {}).value;
+      const selectedDistrict = (document.getElementById(`input-district`) || {}).value;
+
+      grid.innerHTML = ``;
+      countyRec.zones.forEach(function (zone) {
+        const panel = document.createElement(`div`);
+        panel.className = `tier-panel`;
+        const h3 = document.createElement(`h3`);
+        h3.textContent = `${countyName}・${zone.label}`;
+        panel.appendChild(h3);
+
+        const capLine = document.createElement(`p`);
+        capLine.className = `meta-caption`;
+        capLine.style.color = `var(--on-surface)`;
+        capLine.innerHTML = `第一級 <strong>${formatCurrency(zone.tiers[0])}</strong> 元 ／ 第二級 <strong>${formatCurrency(zone.tiers[1])}</strong> 元 ／ 第三級 <strong>${formatCurrency(zone.tiers[2])}</strong> 元`;
+        panel.appendChild(capLine);
+
+        const chips = document.createElement(`div`);
+        chips.className = `district-chips`;
+        zone.districts.forEach(function (dist) {
+          const span = document.createElement(`span`);
+          const isActive = selectedCounty === countyName && selectedDistrict === dist;
+          span.className = `district-chip` + (isActive ? ` district-chip--active` : ``);
+          span.textContent = dist;
+          chips.appendChild(span);
+        });
+        panel.appendChild(chips);
+        grid.appendChild(panel);
+      });
+    }
+
+    function clearRefFilter() {
+      const input = document.getElementById(`ref-county-filter`);
+      if (input) input.value = ``;
+      renderMasterReferenceTable();
+    }
+
+    function renderMasterReferenceTable() {
+      const tbody = document.getElementById(`master-ref-tbody`);
+      if (!tbody) return;
+      const keyword = ((document.getElementById(`ref-county-filter`) || {}).value || ``).trim();
+      tbody.innerHTML = ``;
+
+      COUNTY_DATA.forEach(function (c) {
+        c.zones.forEach(function (z) {
+          const distListStr = z.districts.join(`、`);
+          const match = !keyword ||
+            c.county.indexOf(keyword) !== -1 ||
+            z.label.indexOf(keyword) !== -1 ||
+            distListStr.indexOf(keyword) !== -1;
+          if (!match) return;
+
+          const tr = document.createElement(`tr`);
+          if (c.county === `臺中市`) tr.className = `row-highlight`;
+
+          const tdArea = document.createElement(`td`);
+          const zoneTitle = c.zones.length > 1 ? `${c.county}（${z.label}）` : `${c.county}（${z.label}）`;
+          tdArea.innerHTML = `<strong>${zoneTitle}</strong>` + (c.zones.length > 1 ? `<br><span class="meta-caption">${distListStr}</span>` : ``);
+
+          const tdT1 = document.createElement(`td`);
+          tdT1.className = `num`;
+          tdT1.textContent = formatCurrency(z.tiers[0]) + ` 元`;
+
+          const tdT2 = document.createElement(`td`);
+          tdT2.className = `num`;
+          tdT2.textContent = formatCurrency(z.tiers[1]) + ` 元`;
+
+          const tdT3 = document.createElement(`td`);
+          tdT3.className = `num`;
+          tdT3.textContent = formatCurrency(z.tiers[2]) + ` 元`;
+
+          const tdInc1 = document.createElement(`td`);
+          tdInc1.className = `num`;
+          tdInc1.textContent = formatCurrency(c.incomeLimitNormal) + ` 元`;
+
+          const tdInc2 = document.createElement(`td`);
+          tdInc2.className = `num`;
+          tdInc2.textContent = formatCurrency(c.incomeLimitSpecial) + ` 元`;
+
+          const tdRent = document.createElement(`td`);
+          tdRent.className = `num`;
+          tdRent.textContent = formatCurrency(c.rentCap) + ` 元`;
+
+          tr.appendChild(tdArea);
+          tr.appendChild(tdT1);
+          tr.appendChild(tdT2);
+          tr.appendChild(tdT3);
+          tr.appendChild(tdInc1);
+          tr.appendChild(tdInc2);
+          tr.appendChild(tdRent);
+          tbody.appendChild(tr);
+        });
+      });
+
+      if (tbody.children.length === 0) {
+        const tr = document.createElement(`tr`);
+        const td = document.createElement(`td`);
+        td.colSpan = 7;
+        td.textContent = `找不到符合「${keyword}」的縣市或行政區，請清除搜尋條件再試。`;
+        tr.appendChild(td);
+        tbody.appendChild(tr);
+      }
+    }
+
+    // =========================================================================
+    // 8. Agency Contacts & Document Checklist
+    // =========================================================================
+    function renderAgencyDetail(countyName) {
+      const box = document.getElementById(`agency-detail-box`);
+      if (!box) return;
+      const rec = AGENCY_DATA.find(function (a) { return a.county === countyName; }) || AGENCY_DATA[0];
+      box.innerHTML = `
+        <h4 style="margin: 0 0 var(--space-sm) 0; font-size: var(--subhead-size); font-weight: 800;">${rec.county}｜${rec.org}</h4>
+        <ul class="summary-list">
+          <li class="summary-row"><span class="summary-key">受理地址</span><span class="summary-val">${rec.address}</span></li>
+          <li class="summary-row"><span class="summary-key">聯絡電話</span><span class="summary-val">${rec.phone}</span></li>
+          <li class="summary-row"><span class="summary-key">傳真號碼</span><span class="summary-val">${rec.fax}</span></li>
+          <li class="summary-row"><span class="summary-key">臨櫃時間</span><span class="summary-val">${rec.hours}</span></li>
+        </ul>
+      `;
+    }
+
+    function renderAllAgenciesTable() {
+      const tbody = document.getElementById(`all-agencies-tbody`);
+      if (!tbody) return;
+      tbody.innerHTML = ``;
+      AGENCY_DATA.forEach(function (a) {
+        const tr = document.createElement(`tr`);
+        if (a.county === `臺中市`) tr.className = `row-highlight`;
+        tr.innerHTML = `
+          <td><strong>${a.county}</strong></td>
+          <td>${a.org}</td>
+          <td>${a.address}</td>
+          <td>電話：${a.phone}<br>傳真：${a.fax}</td>
+          <td>${a.hours}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function handleDocCheckChange() {
+      const boxes = document.querySelectorAll(`#doc-checklist-container input[type="checkbox"]`);
+      let count = 0;
+      docCheckedMap = {};
+      boxes.forEach(function (box) {
+        const id = box.getAttribute(`data-doc-id`);
+        if (id) docCheckedMap[id] = box.checked;
+        if (box.checked) count++;
+      });
+      const progressText = document.getElementById(`doc-progress-text`);
+      if (progressText) {
+        progressText.textContent = `已確認項目：${count} / ${boxes.length} 項`;
+      }
+      persistAppState();
+    }
+
+    function resetDocChecklist() {
+      const boxes = document.querySelectorAll(`#doc-checklist-container input[type="checkbox"]`);
+      boxes.forEach(function (box) { box.checked = false; });
+      handleDocCheckChange();
+    }
+
+    // =========================================================================
+    // 9. State Persistence (notebookAppApi) & Initialization
+    // =========================================================================
+    function collectAppState() {
+      const socialList = getCheckedSocialList();
+      return {
+        county: (document.getElementById(`input-county`) || {}).value || `臺中市`,
+        district: (document.getElementById(`input-district`) || {}).value || `西屯區`,
+        rent: (document.getElementById(`input-rent`) || {}).value || `12000`,
+        ageGroup: (document.getElementById(`input-age-group`) || {}).value || `under40`,
+        members: (document.getElementById(`input-members`) || {}).value || `1`,
+        incomeMode: (document.getElementById(`input-income-mode`) || {}).value || `monthly_avg`,
+        incomeVal: (document.getElementById(`input-income-val`) || {}).value || `38000`,
+        noHouse: !!(document.getElementById(`chk-no-house`) || {}).checked,
+        noOtherSub: !!(document.getElementById(`chk-no-other-sub`) || {}).checked,
+        legalHouse: !!(document.getElementById(`chk-legal-house`) || {}).checked,
+        econStatus: getRadioValue(`econ-status`),
+        singleYouth: !!(document.getElementById(`chk-single-youth`) || {}).checked,
+        newlywed: !!(document.getElementById(`chk-newlywed`) || {}).checked,
+        marriageEra: (document.getElementById(`input-marriage-era`) || {}).value || `after115`,
+        oldChildren: (document.getElementById(`input-children-old`) || {}).value || `0`,
+        newChildren: (document.getElementById(`input-children-new`) || {}).value || `0`,
+        socialList: socialList,
+        docCheckedMap: docCheckedMap
+      };
+    }
+
+    function restoreAppState(state) {
+      if (!state || typeof state !== `object`) return;
+      if (state.county) {
+        const countySel = document.getElementById(`input-county`);
+        if (countySel) countySel.value = state.county;
+        populateDistrictsForCounty(state.county, state.district);
+        const agencySel = document.getElementById(`agency-county-select`);
+        if (agencySel) {
+          agencySel.value = state.county;
+          renderAgencyDetail(state.county);
+        }
+      }
+      if (state.rent !== undefined) {
+        const rentEl = document.getElementById(`input-rent`);
+        const sliderEl = document.getElementById(`slider-rent`);
+        if (rentEl) rentEl.value = state.rent;
+        if (sliderEl) sliderEl.value = Math.min(Math.max(parseInt(state.rent, 10) || 12000, 1000), 65000);
+      }
+      if (state.ageGroup && document.getElementById(`input-age-group`)) document.getElementById(`input-age-group`).value = state.ageGroup;
+      if (state.members && document.getElementById(`input-members`)) document.getElementById(`input-members`).value = state.members;
+      if (state.incomeMode && document.getElementById(`input-income-mode`)) {
+        document.getElementById(`input-income-mode`).value = state.incomeMode;
+        const label = document.getElementById(`income-val-label`);
+        if (label) {
+          label.textContent = state.incomeMode === `annual_total`
+            ? `家庭成員最新年度綜所稅各類所得給付總額合計（新臺幣元／年）`
+            : `家庭平均每人每月所得（新臺幣元／月）`;
+        }
+      }
+      if (state.incomeVal !== undefined && document.getElementById(`input-income-val`)) document.getElementById(`input-income-val`).value = state.incomeVal;
+      if (typeof state.noHouse === `boolean` && document.getElementById(`chk-no-house`)) document.getElementById(`chk-no-house`).checked = state.noHouse;
+      if (typeof state.noOtherSub === `boolean` && document.getElementById(`chk-no-other-sub`)) document.getElementById(`chk-no-other-sub`).checked = state.noOtherSub;
+      if (typeof state.legalHouse === `boolean` && document.getElementById(`chk-legal-house`)) document.getElementById(`chk-legal-house`).checked = state.legalHouse;
+
+      if (state.econStatus) {
+        const radio = document.querySelector(`input[name="econ-status"][value="` + state.econStatus + `"]`);
+        if (radio) radio.checked = true;
+      }
+      if (typeof state.singleYouth === `boolean` && document.getElementById(`chk-single-youth`)) document.getElementById(`chk-single-youth`).checked = state.singleYouth;
+      if (typeof state.newlywed === `boolean` && document.getElementById(`chk-newlywed`)) {
+        document.getElementById(`chk-newlywed`).checked = state.newlywed;
+        const panel = document.getElementById(`newlywed-panel`);
+        if (panel) panel.hidden = !state.newlywed;
+      }
+      if (state.marriageEra && document.getElementById(`input-marriage-era`)) document.getElementById(`input-marriage-era`).value = state.marriageEra;
+      if (state.oldChildren && document.getElementById(`input-children-old`)) document.getElementById(`input-children-old`).value = state.oldChildren;
+      if (state.newChildren && document.getElementById(`input-children-new`)) document.getElementById(`input-children-new`).value = state.newChildren;
+
+      if (Array.isArray(state.socialList)) {
+        document.querySelectorAll(`input[name="social-status"]`).forEach(function (el) {
+          el.checked = state.socialList.indexOf(el.value) !== -1;
+        });
+      }
+      if (state.docCheckedMap && typeof state.docCheckedMap === `object`) {
+        docCheckedMap = state.docCheckedMap;
+        const boxes = document.querySelectorAll(`#doc-checklist-container input[type="checkbox"]`);
+        let count = 0;
+        boxes.forEach(function (box) {
+          const id = box.getAttribute(`data-doc-id`);
+          box.checked = !!(id && docCheckedMap[id]);
+          if (box.checked) count++;
+        });
+        const progressText = document.getElementById(`doc-progress-text`);
+        if (progressText) progressText.textContent = `已確認項目：${count} / ${boxes.length} 項`;
+      }
+    }
+
+    async function persistAppState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(collectAppState());
+        } catch (err) {
+          // Ignore transient persistence errors silently
+        }
+      }
+    }
+
+    async function initApp() {
+      initCountySelectors();
+      populateDistrictsForCounty(`臺中市`, `西屯區`);
+      renderDistrictSpotlight(`臺中市`);
+      renderMasterReferenceTable();
+      renderAgencyDetail(`臺中市`);
+      renderAllAgenciesTable();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const savedState = await window.notebookAppApi.getAppState();
+          if (savedState) restoreAppState(savedState);
+        } catch (err) {
+          // Fallback to defaults
+        }
+      }
+
+      calculateAndRender();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
